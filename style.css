@@ -1,0 +1,114 @@
+.low-nav{
+    background-color: #044A80;
+    display: flex;
+    width: 100%;
+    height: 60px;
+    gap: 480px;
+}
+.low-nav h1{
+color: white;
+padding-left: 10px;
+}
+.low-nav a{
+    text-decoration: none;
+    color: white;
+}
+.low-nav li{
+    list-style: none;
+    padding-top: 13px;
+}
+.low-nav ul{
+    display: flex;
+    gap: 15px;
+}
+.icons{
+    display: flex;
+    justify-content: flex-end;
+    gap: 30px;
+}
+.up-nav{
+        background-color: #044A80;
+height: 40px;
+width: 100%;
+    border-bottom: rgba(255, 255, 255, 0.314) 1px solid;
+
+}
+.up-nav ul{
+    display: flex;
+        background-color: #044A80;
+        gap: 15px;
+        justify-content: flex-end;
+        padding-right: 20px;
+}
+.up-nav a{
+    text-decoration: none;
+    color: white;
+}
+.up-nav li{
+    list-style: none;
+}
+img{
+    width: 400px;
+    height: 500px;
+}
+.slides{
+            background-color: #145d95;
+width: 90%;
+margin: auto;
+margin-top: 40px;
+}
+.news{
+    gap: 200px;
+    padding-inline: 90px;
+    padding-block: 40px;
+    margin-bottom: 50px;
+}
+.sld-txt{
+    padding-top: 80px;
+}
+.sld-txt button{
+    border-radius: 40px;
+    padding-block: 11px;
+    padding-inline: 14px;
+    margin-top: 35px;
+    background-color: white;
+}
+.cards{
+    display: flex;
+    overflow: hidden;
+    margin-top: 40px;
+}
+.rt{
+    display: flex;
+    flex-direction: column;
+    overflow: auto;
+    gap: 10px;
+}
+.imgg{
+    width: 100%;
+    display: flex;
+
+}
+.lft img{
+    width:100%;
+    height: 50%;
+}
+.card{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    padding-right: 30px;
+    padding-left: 25px;
+    padding-top: 30px;
+
+}
+.crd{
+    height: 190px;
+    width: 100%;
+    gap: 500px;
+}
+.lft{
+    margin-left: 75px;
+    border: none;
+    
+}
